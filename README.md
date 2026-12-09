@@ -81,3 +81,5 @@ layer is also tested against real sockets on the loopback
 Apache-2.0 (see `LICENSE`). The protocol code is a JavaScript port of parts
 of the `tololib` Python library (MIT, Matthias Lohr): see
 `THIRD_PARTY_NOTICES.md`.
+
+TOLO and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by TOLO.

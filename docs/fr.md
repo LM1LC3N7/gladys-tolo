@@ -213,3 +213,5 @@ l'App Box, durée, fin prévue). Aucun secret n'existe dans cette intégration.
 
 Basée sur la bibliothèque Python tololib (MIT, Matthias Lohr), portée en
 JavaScript : voir `THIRD_PARTY_NOTICES.md`.
+
+TOLO et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec TOLO ni approuvée par TOLO.

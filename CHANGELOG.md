@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for TOLO (no logo: none found for the TOLO brand)
+
 ## [0.1.2] - 2026-12-04
 
 ### Security

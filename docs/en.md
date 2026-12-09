@@ -197,3 +197,5 @@ planned end). No secret exists in this integration.
 
 Based on the tololib Python library (MIT, Matthias Lohr), ported to
 JavaScript: see `THIRD_PARTY_NOTICES.md`.
+
+TOLO and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by TOLO.

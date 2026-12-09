@@ -40,3 +40,5 @@ SOFTWARE.
 
 The runtime dependency `@gladysassistant/integration-sdk` (Apache-2.0) and
 the base image `node:24-alpine` carry their own licenses.
+
+TOLO and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by TOLO.

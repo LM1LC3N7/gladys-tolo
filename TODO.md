@@ -166,3 +166,4 @@ up to date at the end of every milestone.
   planned (milestone 3).
 - **Poll interval**: 30 s by default, 10 s to 1 h (a local device).
 - **Cover**: `scripts/cover.mjs` (plain Node), 800×534.
+- Official logo (rule of Louis 2026-12-05): none (introuvable). https://www.tolosauna.com (Shenzhen TOLO Leisure Equipment Co., Limited, copyright line only, no terms or brand page) shows a "Steamtec" logo in its header, not a TOLO one, and the link between tololib's "TOLO steam generators" and this maker is not confirmed. Notice names "their respective owner".

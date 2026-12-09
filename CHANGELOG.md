@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Trademark notice for TOLO (no logo: none found for the TOLO brand)
@@ -42,6 +44,7 @@ the notes of the version's GitHub Release.
   on is followed by a turn off.
 - "Test the connection" button; documentation in English and French.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-tolo/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-tolo/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-tolo/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-tolo/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-tolo/releases/tag/v0.1.1
